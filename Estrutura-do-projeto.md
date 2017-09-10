@@ -12,7 +12,7 @@
     <td rowspan="3">-p</td>
     <td>Desconsiderar tabulações, quebra de linhas e espaços desnecessários</td>
     <td rowspan="4">-</td>
-    <td rowspan="4">-</td>
+    <td rowspan="4">Regex</td>
   </tr>
   <tr>
     <td>Retirar Comentários</td>
