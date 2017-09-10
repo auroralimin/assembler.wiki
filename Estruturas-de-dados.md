@@ -1,11 +1,14 @@
 # line
 
-Componentes:
--    int: nLine   (Número da linha)
-- String: sLine   (Conteúdo da linha inteiro)
-- String: label   (Label da linha)
-- String: command (Instrução assembly)
-- String: attr1   (Primeiro parâmetro)
-- String: attr2   (Segundo parâmetro)
--    int: mod1    (Primeiro Modificador)
--    int: mod2    (Segundo Modificador)
+Componentes: 
+
+\<tipo\>: \<nome\> [\<necessário ou não\>] \<descrição\>
+
+-    int: nLine   [necessário]    (Número da linha)
+- String: sLine   [necessário]    (Conteúdo da linha inteiro)
+- String: command [necessário]    (Instrução assembly)
+- String: label   [desnecessário] (Label da linha)
+- String: attr1   [desnecessário] (Primeiro parâmetro)
+-    int: mod1    [desnecessário] (Primeiro Modificador)
+- String: attr2   [desnecessário] (Segundo parâmetro)
+-    int: mod2    [desnecessário] (Segundo Modificador)
