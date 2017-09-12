@@ -1,1 +1,1 @@
-Seja bem-vindo a Wiki!
+Welcome to assembler wiki!
